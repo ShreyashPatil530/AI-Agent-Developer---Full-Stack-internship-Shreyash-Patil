@@ -1,0 +1,9 @@
+{
+  "invoice_file": "Invoice_5_Missing_PO.pdf",
+  "extracted_invoice_number": "EC-7721",
+  "matched_po": "PO-2024-005",
+  "recommendation": "flag_for_review",
+  "reasoning": "Warning: PO matched via fuzzy logic (fuzzy_supplier_items), not exact reference.",
+  "discrepancies": [],
+  "confidence": 0.95
+}

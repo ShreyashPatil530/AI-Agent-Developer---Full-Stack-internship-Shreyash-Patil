@@ -1,0 +1,9 @@
+{
+  "invoice_file": "Invoice_3_Different_Format.pdf",
+  "extracted_invoice_number": "MC-INV-3421",
+  "matched_po": "PO-2024-003",
+  "recommendation": "auto_approve",
+  "reasoning": "Perfect match. All lines and totals align with PO.",
+  "discrepancies": [],
+  "confidence": 0.99
+}

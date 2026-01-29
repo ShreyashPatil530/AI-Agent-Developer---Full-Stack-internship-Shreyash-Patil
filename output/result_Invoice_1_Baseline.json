@@ -1,0 +1,9 @@
+{
+  "invoice_file": "Invoice_1_Baseline.pdf",
+  "extracted_invoice_number": "INV-2024-1001",
+  "matched_po": "PO-2024-001",
+  "recommendation": "auto_approve",
+  "reasoning": "Perfect match. All lines and totals align with PO.",
+  "discrepancies": [],
+  "confidence": 0.99
+}

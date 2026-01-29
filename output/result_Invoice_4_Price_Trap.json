@@ -1,0 +1,24 @@
+{
+  "invoice_file": "Invoice_4_Price_Trap.pdf",
+  "extracted_invoice_number": "GPS-8842",
+  "matched_po": "PO-2024-004",
+  "recommendation": "flag_for_review",
+  "reasoning": "Warning: Price variance (>5%) on Ibuprofen BP 200mg.; Warning: Total amount does not match PO.",
+  "discrepancies": [
+    {
+      "type": "total_mismatch",
+      "invoice_value": 13476.0,
+      "po_value": 13176.0,
+      "message": "Total mismatch: 13476.0 vs 13176.0 (Diff: 300.00)"
+    },
+    {
+      "type": "price_mismatch",
+      "item": "Ibuprofen BP 200mg",
+      "invoice_price": 88.0,
+      "po_price": 80.0,
+      "variance_pct": 10.0,
+      "message": "Price mismatch for 'Ibuprofen BP 200mg': 88.0 vs 80.0 (10.0%)"
+    }
+  ],
+  "confidence": 0.99
+}
